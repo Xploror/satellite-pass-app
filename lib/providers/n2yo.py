@@ -110,6 +110,6 @@ def fetch_trajectory(sat_objs: list, lab_obj, sec_ahead: int = 300) -> tuple[dic
                 break
             except requests.exceptions.RequestException as e:
                 if attempt == 4:
-                    raise ConnectionError(f"{url} unreachable!") from e
+                    raise ConnectionError(f"URL unreachable!") from e
 
     return trajectories, visibilities
